@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>QuietClip</title>
+        <sparkle:bundleIdentifier>local.quietclip.history</sparkle:bundleIdentifier>
+        <item>
+            <title>0.17.0</title>
+            <pubDate>Mon, 28 Dec 2026 01:51:28 +0800</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/aixioofficial/QuietClip-Releases/releases/download/v0.17.0/QuietClip-0.17.0-universal.zip" length="2673821" type="application/octet-stream" sparkle:edSignature="JQq6EJIfVHCiLxXPltRRQvlDeuANnWpXcgYqVlbnPLJJDZpaPz+IkpAOQJItj0rGk+88m+Py5Z+5AbkOMpCjAQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: dOKLqLsSROphGHP55VCkvE/wEkuM1QC7T+lGlQVgbGofPPcEsCtw0yMHEhL4bGzKFmG2Jj6NAVmkJruAHVROCw==
+length: 1158
+-->
