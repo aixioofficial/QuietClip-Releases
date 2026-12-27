@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>QuietClip</title>
         <sparkle:bundleIdentifier>local.quietclip.history</sparkle:bundleIdentifier>
         <item>
-            <title>0.17.1</title>
-            <pubDate>Mon, 28 Dec 2026 02:27:39 +0800</pubDate>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+            <title>0.17.2</title>
+            <pubDate>Mon, 28 Dec 2026 02:42:22 +0800</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>0.17.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/aixioofficial/QuietClip-Releases/releases/download/v0.17.1/QuietClip-0.17.1-universal.zip" length="2682034" type="application/octet-stream" sparkle:edSignature="GuP3NtvqPdCgasn23WsCttMB6ePbyoqMhcKICFBiSJQ7W41gI4Kt/vHMsFmDRrU8ZzTf/jLNJ12QRTDfspKwBA=="></enclosure>
+            <enclosure url="https://github.com/aixioofficial/QuietClip-Releases/releases/download/v0.17.2/QuietClip-0.17.2-universal.zip" length="2683917" type="application/octet-stream" sparkle:edSignature="NUNMovkMdWwApdiCqSeQPxrFVbHebA86KdRfxBGecLn/iokp1bYo+3yeUUCKuY2H/qHr1YfHk9eCB3xLt918Dg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ljBHg/Co2DsN1ANilD0fNrprzmkalLy5BnlwFCedPBi5SsZ0CR+reF3paaJ5KHrUouszkSMlm7jTZ1MkvOh1CQ==
+edSignature: Y1gL3VVPxHMp5y6N0I9zqQvxqeEuI6BjUdoM18lT7z9BDYM4Ro2aXTFPpBFH7ctt+/dsflgF68mED3lH2In1AA==
 length: 1158
 -->
